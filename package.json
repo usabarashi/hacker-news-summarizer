@@ -20,7 +20,7 @@
     "author": "usabarashi",
     "license": "MIT",
     "devDependencies": {
-        "@google/clasp": "^2.5.0",
+        "@google/clasp": "^3.0.0",
         "@google/genai": "^0.14.1",
         "@types/google-apps-script": "^1.0.78",
         "@types/js-yaml": "^4.0.9",
